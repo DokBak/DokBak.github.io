@@ -5,7 +5,7 @@
 brand: "DokBak"
 
 # text below the brand name
-brand_sub_text: "$site_sample"
+brand_sub_text: "개발 환경 설정과 기록"
 
 # used for seo meta post author (if it's not defined in post)
 name: "DokBak"
@@ -19,7 +19,7 @@ home:
 
 # about page sub title
 about:
-  sub_title: "$site_sample"
+  sub_title: "개발 환경 설정과 기록"
 
 # if you don't want to add copyright year, comment or leave it blank.
 # the year during which the claimed copyright for the work was first asserted.

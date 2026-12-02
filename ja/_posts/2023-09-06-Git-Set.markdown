@@ -14,7 +14,7 @@ category: Setting
 # Tools : Terminal, Visual Studio Code, IntelliJ, Xcode
 # etc : homebrew
 #
-tags: [Macos, Java]
+tags: [Macos, Git]
 # thumbnail image for post
 img: ":settings.png"
 # disable comments on this page

@@ -1,7 +1,7 @@
 ---
 # multilingual page pair id, this must pair with translations of this page. (This name must be unique)
 lng_pair: id_2023_09_08_post
-title: Git Set
+title: Git gitignore
 
 # post specific
 # if not specified, .name will be used from _data/owner/[language].yml
@@ -14,7 +14,7 @@ category: Setting
 # Tools : Terminal, Visual Studio Code, IntelliJ, Xcode
 # etc : homebrew
 #
-tags: [Macos, Java]
+tags: [Macos, Git]
 # thumbnail image for post
 img: ":settings.png"
 # disable comments on this page

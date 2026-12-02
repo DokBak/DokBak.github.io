@@ -1,2 +1,16 @@
 .DS_Store
-.DS_Store
+
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler
+.bundle/
+vendor/
+Gemfile.lock
+
+# Claude 작업 파일
+works/
+.claude/
